@@ -97,7 +97,7 @@ Electron Hub 是一个统一的 OpenAI 兼容平台，通过单个 API key 提�
 1. 在 [Electron Hub](https://playground.electronhub.ai/console) 创建账户。
 2. 从 **Console → API Keys** 页面生成 API key。
 
-## 自定义 OpenAI 兼容 endpoint
+## 自定义 OpenAI 兼容 endpoint {#custom-openai-compatible-endpoint}
 
 !!!warning
 重要的是要注意，我们不为你可能遇到的问题提供支持！
@@ -138,6 +138,10 @@ Electron Hub 是一个统一的 OpenAI 兼容平台，通过单个 API key 提�
 勾选 'Bypass API status check' 以防止 SillyTavern 提醒你 API endpoint 无法正常工作。如果你的 API endpoint 工作正常但 SillyTavern 继续显示警告，请启用此选项。
 
 点击 "Test Message" 通过向模型发送一个简单的提示来验证连接性。
+
+!!!info 要为外部服务提供商编写文档？
+服务提供商开发者请阅读[集成外部服务提供商](/for-contributors/provider-integrations/)，其中包含由服务提供商自行维护的设置指南模板，以及 UI 扩展、服务器插件和官方集成等途径的说明。
+!!!
 
 ## Prompt 后处理 {#prompt-post-processing}
 

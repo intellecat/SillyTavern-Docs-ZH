@@ -36,6 +36,7 @@ UI 扩展通过钩入 SillyTavern 的事件和 API 来扩展其功能。扩展�
 查看简单 SillyTavern 扩展的实例：
 
 * <https://github.com/city-unit/st-extension-example> - 基础扩展模板，展示了清单文件创建、本地脚本导入、添加设置 UI 面板以及持久化扩展设置的用法。
+* <https://github.com/SillyTavern/Extension-ProviderExample> - 向 Chat Completion 来源列表添加具名服务提供商的扩展示例。请参阅[构建服务提供商扩展](Provider-Integrations#option-1-build-a-provider-extension)。
 * <https://github.com/search?q=topic%3Aextension+org%3ASillyTavern&type=Repositories> - GitHub 上所有官方 SillyTavern 扩展的列表。
 
 ## 打包

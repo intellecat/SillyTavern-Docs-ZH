@@ -23,6 +23,12 @@ STscript 是一种功能强大的脚本语言，基于批量聊天命令构建�
 :::
 
 :::callout
+**[外部服务提供商集成（External Provider Integrations）](Provider-Integrations)**
+
+在 Custom OpenAI 兼容设置、UI 扩展、服务器插件，或先行讨论官方集成之间做出选择。
+:::
+
+:::callout
 **[UI 扩展（UI Extensions）](Writing-Extensions)**
 
 UI 扩展在浏览器环境中运行，通过挂载 SillyTavern 的事件和 API 来扩展其功能。
